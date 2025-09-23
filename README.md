@@ -1,2 +1,2 @@
-# TempatWisataOOP_055
+# BioskopOOP_055
 LATIHAN OOP
